@@ -7,6 +7,6 @@
 - 支持实时流式翻译，用户在输入文字时，它会自动同步进行翻译
 - 用户可手动选择翻译方向，也可以系统自动识别
 
-下载链接，华硕网盘：[](https://www.asuswebstorage.com/navigate/a/#/s/8E73598D931F496C8D2560E083FC76834)
+下载链接，华硕网盘：[https://www.asuswebstorage.com/navigate/a/#/s/8E73598D931F496C8D2560E083FC76834](https://www.asuswebstorage.com/navigate/a/#/s/8E73598D931F496C8D2560E083FC76834)
 
 ![](minide.jpg)
