@@ -7,6 +7,6 @@
 - 支持实时流式翻译，用户在输入文字时，它会自动同步进行翻译
 - 用户可手动选择翻译方向，也可以系统自动识别
 
-下载链接，[https://www.asuswebstorage.com/navigate/a/#/s/8E73598D931F496C8D2560E083FC76834](https://github.com/bashigestudio/minide/releases)
+下载链接，[https://github.com/bashigestudio/minide/releases](https://github.com/bashigestudio/minide/releases)
 
 ![](minide.jpg)
